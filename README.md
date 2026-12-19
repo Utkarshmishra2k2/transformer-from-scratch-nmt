@@ -45,7 +45,7 @@ Each folder is self-contained and has its own README with full setup details.
 ## Quick start
  
 ```bash
-git clone https://github.com/<your-username>/transformer-from-scratch-nmt.git
+git clone https://github.com/Utkarshmishra2k2/transformer-from-scratch-nmt.git
 cd transformer-from-scratch-nmt/german
 pip install -r requirements.txt
 python train.py        # downloads Multi30k, trains tokenizer and model
